@@ -1,0 +1,5 @@
+<svg width="20" height="22" viewBox="0 0 20 22" fill="none" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+  <polygon points="10,0 20,5.5 10,11 0,5.5" fill="#FF1755" />
+  <polygon points="0,5.5 10,11 10,22 0,16.5" fill="#F3EFE6" />
+  <polygon points="10,11 20,5.5 20,16.5 10,22" fill="#2A2830" />
+</svg>

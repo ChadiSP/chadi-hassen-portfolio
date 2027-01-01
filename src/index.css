@@ -1,0 +1,306 @@
+@import "./styles/tokens.css";
+@import "tailwindcss";
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-void);
+    color: var(--bone-top);
+    font-family: var(--font-mono);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: var(--crimson);
+    color: var(--bg-void);
+  }
+}
+
+/* Font utility helpers */
+.font-display {
+  font-family: var(--font-display);
+}
+.font-pixel {
+  font-family: var(--font-pixel);
+}
+.font-mono-tech {
+  font-family: var(--font-mono);
+}
+
+/* Void background radial vignette matching concept-b */
+.void-backdrop {
+  background: radial-gradient(
+    circle at 51% 44%,
+    var(--bg-void-glow) 0%,
+    var(--bg-void-mid) 40%,
+    var(--bg-void) 100%
+  );
+  transition: background 0.5s ease;
+}
+
+/* Overclock / Konami corruption state */
+.overclock-active.void-backdrop,
+.overclock-active .void-backdrop {
+  background: radial-gradient(
+    circle at 51% 44%,
+    #280914 0%,
+    #14060b 44%,
+    #090407 100%
+  );
+}
+
+.overclock-active {
+  --accent-primary: #F3EFE6;
+  --accent-secondary: #FF1755;
+}
+
+.overclock-scanlines {
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(255, 23, 85, 0.04) 0px,
+    rgba(255, 23, 85, 0.04) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+}
+
+/* 1-frame chromatic split triggered on hover scramble / filter switch / glitch */
+.chromatic-split {
+  text-shadow:
+    -2px 0 0 #ff1755,
+    2px 0 0 #00f0ff;
+}
+
+/* Subtle SVG filter / pulse keyframes */
+@keyframes float-monolith {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes float-cube-a {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes float-cube-b {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(6px);
+  }
+}
+
+@keyframes glitch-flash {
+  0% {
+    filter: none;
+    transform: translate(0, 0);
+  }
+  20% {
+    filter: drop-shadow(-4px 0 0 #ff1755) drop-shadow(4px 0 0 #00f0ff);
+    transform: translate(2px, -1px);
+  }
+  45% {
+    filter: drop-shadow(3px 0 0 #ff1755) drop-shadow(-3px 0 0 #f3efe6);
+    transform: translate(-2px, 1px);
+  }
+  70% {
+    filter: drop-shadow(-2px 0 0 #00f0ff) drop-shadow(2px 0 0 #ff1755);
+    transform: translate(1px, 0);
+  }
+  100% {
+    filter: none;
+    transform: translate(0, 0);
+  }
+}
+
+@keyframes signal-packet {
+  0% {
+    stroke-dashoffset: 118;
+    opacity: 0;
+  }
+  12% {
+    opacity: 1;
+  }
+  84% {
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: -22;
+    opacity: 0;
+  }
+}
+
+@keyframes toast-enter {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes drawer-in-right {
+  0% {
+    opacity: 0;
+    transform: translateX(28px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes boot-line-sweep {
+  0% {
+    transform: scaleX(0);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scaleX(1);
+    opacity: 0;
+  }
+}
+
+.animate-float-monolith {
+  animation: float-monolith 5.6s ease-in-out infinite;
+}
+
+.animate-float-cube-a {
+  animation: float-cube-a 4.4s ease-in-out infinite;
+}
+
+.animate-float-cube-b {
+  animation: float-cube-b 5.1s ease-in-out infinite;
+}
+
+.animate-glitch-flash {
+  animation: glitch-flash 0.34s steps(2, end);
+}
+
+.animate-signal-packet {
+  stroke-dasharray: 18 120;
+  animation: signal-packet 0.85s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.animate-toast-enter {
+  animation: toast-enter 0.24s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-drawer-in {
+  animation: drawer-in-right 0.24s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Boot assembly transitions */
+.boot-piece {
+  transition:
+    opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.boot-piece-hidden-up {
+  opacity: 0;
+  transform: translateY(-26px);
+}
+
+.boot-piece-hidden-down {
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+.boot-piece-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Interactive isometric tile transitions */
+.iso-tile-group {
+  transition:
+    opacity 0.32s ease,
+    filter 0.28s ease;
+}
+
+.iso-tile-body {
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.iso-tile-shadow {
+  transition:
+    opacity 0.28s ease,
+    transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+/* Monolith pad press interaction */
+.monolith-pad {
+  cursor: pointer;
+  outline: none;
+  transition: transform 0.08s ease, filter 0.14s ease, opacity 0.18s ease;
+}
+
+.monolith-pad:hover {
+  filter: brightness(1.28);
+}
+
+.monolith-pad:focus-visible {
+  filter: brightness(1.35) drop-shadow(0 0 5px rgba(255, 23, 85, 0.85));
+}
+
+.monolith-pad-active {
+  transform: translateY(3px);
+  filter: brightness(1.45) drop-shadow(0 0 6px rgba(255, 23, 85, 0.65));
+}
+
+/* Reduced motion safeguard */
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-monolith,
+  .animate-float-cube-a,
+  .animate-float-cube-b,
+  .animate-signal-packet {
+    animation: none;
+  }
+  .boot-piece {
+    transition: none;
+  }
+}
+
+/* Custom razor-sharp scrollbar for drawers & Fast Mode */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-void);
+}
+::-webkit-scrollbar-thumb {
+  background: #28262e;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--crimson);
+}

@@ -1,0 +1,37 @@
+/* =============================================================================
+   CONCEPT B — ISOMETRIC PIXEL MONOLITH × SLASHED ARCADE TOKENS
+   3-Color Identity: Deep Obsidian Black + Warm Bone White + Electric Crimson
+   Isometric 30° Basis (integer pixel precision, error < 0.06%):
+     X-axis (+30°):  dx = +26, dy = +15
+     Y-axis (+150°): dx = -26, dy = +15
+     Z-axis (up):    dx =   0, dy = -30
+   ============================================================================= */
+
+:root {
+  /* Core Palette */
+  --bg-void: #09090B;
+  --bg-void-mid: #0E0D11;
+  --bg-void-glow: #17151B;
+  --shadow-cast: #030304;
+
+  /* Architectural Obsidian Value Ramp (30° isometric face lighting) */
+  --iso-dark-top: #28262E;
+  --iso-dark-left: #1A191F;
+  --iso-dark-right: #111014;
+
+  /* Bone White Value Ramp (structural highlights & SWE identity) */
+  --bone-top: #F3EFE6;
+  --bone-left: #C9C3B8;
+  --bone-right: #928C82;
+  --bone-muted: rgba(243, 239, 230, 0.72);
+  --bone-subtle: rgba(243, 239, 230, 0.48);
+
+  /* Electric Crimson Accent (surgical highlights & AUDIO identity) */
+  --crimson: #FF1755;
+  --crimson-soft: rgba(255, 23, 85, 0.34);
+
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-pixel: 'Silkscreen', monospace;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+}

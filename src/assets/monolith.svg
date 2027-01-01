@@ -1,0 +1,88 @@
+<svg viewBox="536 72 372 604" fill="none" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+  <!-- Soft floating shadow diamond beneath plinth -->
+  <polygon points="720,484 876,574 720,664 564,574" fill="#030304" opacity="0.82" />
+
+  <!-- Lower floating sub-pedestal (detached underneath) -->
+  <polygon points="720,492 785,529.5 720,567 655,529.5" fill="#212026" />
+  <polygon points="655,529.5 720,567 720,587 655,549.5" fill="#16151A" />
+  <polygon points="720,567 785,529.5 785,549.5 720,587" fill="#0F0E12" />
+  <polygon points="670,547 704,566.5 704,570.5 670,551" fill="#FF1755" />
+
+  <!-- Main Stepped Base Plinth (6x6 isometric deck) -->
+  <polygon points="720,336 876,426 720,516 564,426" fill="#28262E" />
+  <polygon points="720,336 876,426 871,429 720,342 569,429 564,426" fill="#F3EFE6" opacity="0.24" />
+  <polygon points="564,426 720,516 720,546 564,456" fill="#1A191F" />
+  <polygon points="720,516 876,426 876,456 720,546" fill="#111014" />
+  <polygon points="564,444 720,534 720,538 564,448" fill="#F3EFE6" opacity="0.85" />
+  <polygon points="720,534 748,518 748,522 720,538" fill="#FF1755" />
+
+  <!-- Synthesizer Console Deck (Front-Right stepped terrace on plinth) -->
+  <polygon points="726,386 842,453 764,498 648,431" fill="#F3EFE6" />
+  <polygon points="648,431 764,498 764,512 648,445" fill="#C9C3B8" />
+  <polygon points="764,498 842,453 842,467 764,512" fill="#928C82" />
+
+  <!-- 4 Isometric Step-Sequencer Keys -->
+  <polygon points="676,434 696,445.5 683,453 663,441.5" fill="#09090B" />
+  <polygon points="702,449 722,460.5 709,468 689,456.5" fill="#FF1755" />
+  <polygon points="728,464 748,475.5 735,483 715,471.5" fill="#09090B" />
+  <polygon points="754,479 774,490.5 761,498 741,486.5" fill="#2E2C34" />
+
+  <!-- Isometric Rotary Knob 1 (Crimson Cap) -->
+  <polygon points="748,412 764,421 748,430 732,421" fill="#FF1755" />
+  <polygon points="732,421 748,430 748,440 732,431" fill="#1C1B21" />
+  <polygon points="748,430 764,421 764,431 748,440" fill="#09090B" />
+
+  <!-- Isometric Rotary Knob 2 (Obsidian Cap with Bone Dot) -->
+  <polygon points="790,436 806,445 790,454 774,445" fill="#26242C" />
+  <polygon points="790,441 796,444.5 790,448 784,444.5" fill="#F3EFE6" />
+  <polygon points="774,445 790,454 790,464 774,455" fill="#16151A" />
+  <polygon points="790,454 806,445 806,455 790,464" fill="#09090B" />
+
+  <!-- Tall Vertical Monolith Tower -->
+  <polygon points="702,216 780,261 702,306 624,261" fill="#F3EFE6" />
+  <polygon points="624,261 702,306 702,442 624,397" fill="#1F1E25" />
+  <polygon points="702,306 780,261 780,397 702,442" fill="#131217" />
+
+  <!-- Carved Glowing Portal Arch -->
+  <polygon points="722,356 760,334 760,408 722,430" fill="#070709" />
+  <polygon points="722,356 734,349 734,423 722,430" fill="#FF1755" />
+  <polygon points="722,430 760,408 748,401 722,416" fill="#FF1755" opacity="0.34" />
+
+  <!-- Speaker / Vent Louvers -->
+  <polygon points="642,296 684,320 684,325 642,301" fill="#F3EFE6" opacity="0.88" />
+  <polygon points="642,310 684,334 684,339 642,315" fill="#F3EFE6" opacity="0.4" />
+  <polygon points="642,324 684,348 684,353 642,329" fill="#F3EFE6" opacity="0.4" />
+  <polygon points="642,338 684,362 684,367 642,343" fill="#FF1755" />
+
+  <!-- Floating Upper Crown Terrace -->
+  <polygon points="702,172 754,202 702,232 650,202" fill="#2A2830" />
+  <polygon points="650,202 702,232 702,244 650,214" fill="#1B1A20" />
+  <polygon points="702,232 754,202 754,214 702,244" fill="#111014" />
+  <polygon points="702,184 732,201.3 702,218.6 672,201.3" fill="#FF1755" opacity="0.24" />
+
+  <!-- Floating Pixelated Isometric Waveform -->
+  <g id="iso-waveform">
+    <rect x="646" y="142" width="8" height="24" fill="#F3EFE6" opacity="0.65" />
+    <rect x="660" y="120" width="8" height="54" fill="#F3EFE6" />
+    <rect x="660" y="110" width="8" height="6" fill="#FF1755" />
+    <rect x="674" y="138" width="8" height="44" fill="#F3EFE6" opacity="0.72" />
+    <rect x="688" y="96" width="8" height="94" fill="#FF1755" />
+    <rect x="688" y="84" width="8" height="8" fill="#F3EFE6" />
+    <rect x="702" y="112" width="8" height="86" fill="#F3EFE6" />
+    <rect x="702" y="100" width="8" height="8" fill="#FF1755" />
+    <rect x="716" y="136" width="8" height="70" fill="#F3EFE6" opacity="0.78" />
+    <rect x="730" y="118" width="8" height="96" fill="#FF1755" />
+    <rect x="730" y="106" width="8" height="8" fill="#F3EFE6" />
+    <rect x="744" y="156" width="8" height="66" fill="#F3EFE6" opacity="0.82" />
+    <rect x="758" y="182" width="8" height="48" fill="#F3EFE6" opacity="0.55" />
+  </g>
+
+  <!-- Orbiting Satellite Cubes -->
+  <polygon points="560,218 573,225.5 560,233 547,225.5" fill="#F3EFE6" />
+  <polygon points="547,225.5 560,233 560,248 547,240.5" fill="#ABA59B" />
+  <polygon points="560,233 573,225.5 573,240.5 560,248" fill="#232128" />
+
+  <polygon points="884,264 897,271.5 884,279 871,271.5" fill="#FF1755" />
+  <polygon points="871,271.5 884,279 884,294 871,286.5" fill="#24222A" />
+  <polygon points="884,279 897,271.5 897,286.5 884,294" fill="#121116" />
+</svg>
